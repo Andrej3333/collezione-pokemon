@@ -1,6 +1,6 @@
 # Resoconto verifica fonti
 
-Eseguito: 2026-11-30 16:54 UTC, avvio: schedule
+Eseguito: 2026-12-01 23:51 UTC, avvio: schedule
 
 ## 1. TCGdex (catalogo e immagini)
 
@@ -12,21 +12,21 @@ Eseguito: 2026-11-30 16:54 UTC, avvio: schedule
 
 - carta **swsh3-136** (Furret): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, hp, types, evolveFrom, description, stage, attacks, weaknesses, retreat, regulationMark, legal, updated, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-11-30T16:33:32.053Z", "unit": "EUR", "idProduct": 483559, "avg": 0.08, "low": 0.02, "trend": 0.14, "avg1": 0.25, "avg7": 0.1, "avg30": 0.08, "avg-holo": 0.31, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.45, "avg7-holo": 0.29, "avg30-holo": 0.28}
-  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-11-30T16:33:44.716Z", "normal": {"productId": 219333, "lowPrice": 0.02, "midPrice": 0.25, "highPrice": 25.26, "marketPrice": 0.24, "directLowPrice": null}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 19.58, "marketPrice": 0.4, "directLowPrice": null}}
+  - `pricing.cardmarket`: {"updated": "2026-12-01T16:33:31.836Z", "unit": "EUR", "idProduct": 483559, "avg": 0.08, "low": 0.02, "trend": 0.14, "avg1": 0.1, "avg7": 0.12, "avg30": 0.08, "avg-holo": 0.31, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.45, "avg7-holo": 0.29, "avg30-holo": 0.28}
+  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-01T16:33:47.056Z", "normal": {"productId": 219333, "lowPrice": 0.02, "midPrice": 0.25, "highPrice": 25.26, "marketPrice": 0.24, "directLowPrice": null}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 100.4, "marketPrice": 0.39, "directLowPrice": null}}
 - carta **g1-RC32** (Sylveon EX): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, cameoDexIds, hp, types, suffix, attacks, weaknesses, resistances, retreat, legal, updated, thirdParty, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-11-30T16:33:32.017Z", "unit": "EUR", "idProduct": 288530, "avg": 43.08, "low": 15, "trend": 46.61, "avg1": 33.33, "avg7": 41.53, "avg30": 41.23, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
+  - `pricing.cardmarket`: {"updated": "2026-12-01T16:33:31.804Z", "unit": "EUR", "idProduct": 288530, "avg": 43.08, "low": 15, "trend": 47.37, "avg1": 66, "avg7": 42.16, "avg30": 43.61, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
   - `pricing.tcgplayer`: null
 
 ## 2. Cardmarket (file pubblici)
 
 - **prezzi**: scaricato, 16.0 MB
   - campi principali: version, createdAt, priceGuides
-  - createdAt: 2026-11-29T02:46:47+0100
+  - createdAt: 2026-12-01T02:41:16+0100
   - version: 1
-  - `priceGuides`: 81162 elementi
-  - esempio di elemento: `{"idProduct": 271439, "idCategory": 52, "avg": 153.5, "low": 130, "trend": 199.31, "avg1": null, "avg7": null, "avg30": null, "avg-holo": null, "low-holo": null, "trend-holo": 3.93, "avg1-holo": null, "avg7-holo": null, "avg30-holo": null}`
+  - `priceGuides`: 81191 elementi
+  - esempio di elemento: `{"idProduct": 271439, "idCategory": 52, "avg": 153.5, "low": 120, "trend": 199.31, "avg1": null, "avg7": null, "avg30": null, "avg-holo": null, "low-holo": null, "trend-holo": 3.93, "avg1-holo": null, "avg7-holo": null, "avg30-holo": null}`
 - **prodotti singole**: scaricato, 13.9 MB
   - campi principali: version, createdAt, products
   - createdAt: 2026-11-30T13:10:42+0100
@@ -46,9 +46,9 @@ Eseguito: 2026-11-30 16:54 UTC, avvio: schedule
 
 ## 4. Cambi della Banca centrale europea
 
-- JPY: currency='JPY' rate='173.91'/>
+- JPY: currency='JPY' rate='174.37'/>
 			<Cube 
-- USD: currency='USD' rate='1.0894'/>
+- USD: currency='USD' rate='1.0907'/>
 			<Cube 
 
 ## 5. Carte giapponesi: immagini e prodotti Cardmarket
@@ -58,9 +58,9 @@ Eseguito: 2026-11-30 16:54 UTC, avvio: schedule
   - senza: BW8a, CP1, CP2, E1, E2, E3, E4, E5, M-P, M1L, M1S, M2, M2a, M3, M4, M5, M6, M6a, MC, MF, PCG1, PCG2, PCG3, PCG4, PCG5, PCG6, PCG7, PCG8, PCG9, PMCG1, PMCG2, PMCG3, PMCG4, PMCG5, PMCG6, S5I, S5R, S6H, S6K, S7D, S8, S8b, SM10, SM10a, SM10b, SM11, SM11a, SM11b, SM12, SM12a, SM1M, SM1S, SM1p, SM2K, SM2L, SM2p, SM3H, SM3N, SM3p, SM4A, SM4S, SM4p, SM5M, SM5S, SM5p, SM6, SM6a, SM6b, SM7, SM7a, SM7b, SM8, SM8a, SM8b, SM9, SM9a, SM9b, SV-P, SV11B, SV11W
   - parziali: S12a (254/258), SV10 (98/132), SV8 (106/138)
 - carta giapponese **SV2a-210** (基本超エネルギー): immagine si, prodotto Cardmarket 719663, tendenza 10.6
-- carta giapponese **SV4a-360** (コライドンex): immagine si, prodotto Cardmarket 747714, tendenza 5.17
-- carta giapponese **M2a-250** (メガカイリューex): immagine no, prodotto Cardmarket 861493, tendenza 129.17
-- carta giapponese **S12a-262** (アルセウスVSTAR): immagine si, prodotto Cardmarket 687824, tendenza 111.3
+- carta giapponese **SV4a-360** (コライドンex): immagine si, prodotto Cardmarket 747714, tendenza 4.85
+- carta giapponese **M2a-250** (メガカイリューex): immagine no, prodotto Cardmarket 861493, tendenza 127.23
+- carta giapponese **S12a-262** (アルセウスVSTAR): immagine si, prodotto Cardmarket 687824, tendenza 113.18
 - carta giapponese **SM12a-226** (ファイヤー&サンダー&フリーザーGX): immagine no, prodotto Cardmarket 547221, tendenza 275.33
 
 ### Prodotti Cardmarket delle carte giapponesi
@@ -74,7 +74,7 @@ Eseguito: 2026-11-30 16:54 UTC, avvio: schedule
 
 ## 6. TCGCSV (dati TCGplayer scaricabili)
 
-- ultimo aggiornamento: 2026-11-29T20:06:01+0000
+- ultimo aggiornamento: 2026-12-01T20:05:31+0000
 - categoria 3: Pokemon
 - categoria 85: Pokemon Japan
   - set giapponesi su TCGplayer: 463, ultimi: Pokemon Card Fan Club; Pokemon Card Information Promotional cards; Unnumbered Promotional cards; Unnumbered World Championships; Vending Machine cards Series 1 (Blue); Vending Machine cards Series 2 (Red); Vending Machine cards Series 3 (Green); World Hobby Fair
@@ -82,10 +82,10 @@ Eseguito: 2026-11-30 16:54 UTC, avvio: schedule
 
 ## 7. Fonti di immagini per le carte giapponesi
 
-- Bulbagarden Archives, ricerca "Vending": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
-- Bulbagarden Archives, ricerca "Expansion Sheet": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
-- Bulbagarden Archives, ricerca "Mew ex 151": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
-- Bulbapedia, ricerca "Vending series": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
+- Bulbagarden Archives, ricerca "Vending": 212 risultati, es. File:Vending machine SV.png; File:Vending Machine Adventures.png; File:Vending Machine VI.png; File:DPPtHGSS Vending Machine.png; File:RB Vending Machine.png
+- Bulbagarden Archives, ricerca "Expansion Sheet": 127 risultati, es. File:SetSymbolVending.png; File:4PrizeBattleVendingS3.jpg; File:PokémonMachineVendingS3.jpg; File:20DamagefromConfusionVendingS3.jpg; File:3DeckBattleVendingS3.jpg
+- Bulbagarden Archives, ricerca "Mew ex 151": 7 risultati, es. File:Mewex205PokémonCard151.jpg; File:Mewex193PokémonCard151.jpg; File:TCG Uniqlo Mew Kids.jpg; File:Mewex151PokémonCard151.jpg; File:MewexPaldeanFates216.jpg
+- Bulbapedia, ricerca "Vending series": Vending Machine cards (TCG); Master Ball (Gym Challenge 116); Max Revive (Gym Challenge 117); Moon Stone (Vending S1); Nidorina (Vending S3); Coin (TCG)
 - database ufficiale giapponese: risposta 200, 10 KB; inizio: `{
     "result": 1,
     "errMsg": "",
