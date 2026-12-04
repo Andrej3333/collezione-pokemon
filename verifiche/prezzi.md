@@ -1,6 +1,6 @@
 # Aggiornamento prezzi
 
-Eseguito: 2026-12-03 03:02 UTC, avvio: schedule, data dei prezzi: 2026-12-03
+Eseguito: 2026-12-04 04:45 UTC, avvio: schedule, data dei prezzi: 2026-12-04
 
 - carte seguite: 2 (collezione, in viaggio, vendute e wantlist)
 - collegamenti da TCGdex: 1 carte da completare, 0 collegate a Cardmarket, 0 a TCGplayer
@@ -8,12 +8,13 @@ Eseguito: 2026-12-03 03:02 UTC, avvio: schedule, data dei prezzi: 2026-12-03
 - carte giapponesi da abbinare a TCGplayer: nessuna
 - Cardmarket: file del 2026-12-02T02:40:58+0100, 2 prezzi salvati su 2 prodotti
 - TCGplayer: 1 set scaricati, 1 prezzi salvati su 1 prodotti
-- cambi BCE del 2026-12-02: 1 € = 1.0856 $ = 175.17 ¥
+- cambi BCE del 2026-12-03: 1 € = 1.0827 $ = 173.61 ¥
 
-Durata: 4 secondi. Esito: tutto a posto.
+Durata: 5 secondi. Esito: tutto a posto.
 
 ## Esecuzioni
 
+- 2026-12-04 04:45 UTC, avvio: schedule, esito: ok
 - 2026-12-03 03:02 UTC, avvio: schedule, esito: ok
 - 2026-12-01 21:54 UTC, avvio: schedule, esito: ok
 - 2026-11-30 14:21 UTC, avvio: schedule, esito: ok
