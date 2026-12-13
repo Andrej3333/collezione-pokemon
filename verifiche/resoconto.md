@@ -1,6 +1,6 @@
 # Resoconto verifica fonti
 
-Eseguito: 2026-12-12 20:43 UTC, avvio: schedule
+Eseguito: 2026-12-13 19:55 UTC, avvio: schedule
 
 ## 1. TCGdex (catalogo e immagini)
 
@@ -12,11 +12,11 @@ Eseguito: 2026-12-12 20:43 UTC, avvio: schedule
 
 - carta **swsh3-136** (Furret): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, hp, types, evolveFrom, description, stage, attacks, weaknesses, retreat, regulationMark, legal, updated, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-12T12:23:52.478Z", "unit": "EUR", "idProduct": 483559, "avg": 0.1, "low": 0.02, "trend": 0.11, "avg1": 0.02, "avg7": 0.09, "avg30": 0.09, "avg-holo": 0.35, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.33, "avg7-holo": 0.3, "avg30-holo": 0.28}
-  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-12T12:24:04.855Z", "normal": {"productId": 219333, "lowPrice": 0.02, "midPrice": 0.26, "highPrice": 25.27, "marketPrice": 0.26, "directLowPrice": 0.15}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 19.56, "marketPrice": 0.39, "directLowPrice": null}}
+  - `pricing.cardmarket`: {"updated": "2026-12-13T12:23:52.824Z", "unit": "EUR", "idProduct": 483559, "avg": 0.1, "low": 0.02, "trend": 0.11, "avg1": 0.02, "avg7": 0.09, "avg30": 0.09, "avg-holo": 0.35, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.33, "avg7-holo": 0.3, "avg30-holo": 0.28}
+  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-13T12:24:05.379Z", "normal": {"productId": 219333, "lowPrice": 0.02, "midPrice": 0.25, "highPrice": 19.56, "marketPrice": 0.25, "directLowPrice": 0.15}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 19.56, "marketPrice": 0.39, "directLowPrice": null}}
 - carta **g1-RC32** (Sylveon EX): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, cameoDexIds, hp, types, suffix, attacks, weaknesses, resistances, retreat, legal, updated, thirdParty, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-12T12:23:52.471Z", "unit": "EUR", "idProduct": 288530, "avg": 43.08, "low": 14.5, "trend": 48.57, "avg1": 30, "avg7": 49.49, "avg30": 45.42, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
+  - `pricing.cardmarket`: {"updated": "2026-12-13T12:23:52.819Z", "unit": "EUR", "idProduct": 288530, "avg": 43.08, "low": 14.5, "trend": 48.57, "avg1": 30, "avg7": 49.49, "avg30": 45.42, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
   - `pricing.tcgplayer`: null
 
 ## 2. Cardmarket (file pubblici)
@@ -42,7 +42,8 @@ Eseguito: 2026-12-12 20:43 UTC, avvio: schedule
 
 ## 3. pokemontcg.io (prezzi TCGplayer e Cardmarket)
 
-- non raggiungibile (stato 500, HTTP Error 500: Internal Server Error)
+- `tcgplayer`: aggiornato 2026/10/15, prezzi: {"normal": {"low": 0.02, "mid": 0.25, "high": 25.27, "market": 0.27, "directLow": null}, "reverseHolofoil": {"low": 0.17, "mid": 0.43, "high": 19.8, "market": 0.44, "directLow": 0.37}}
+- `cardmarket`: aggiornato 2025/11/21, prezzi: {"averageSellPrice": 0.11, "lowPrice": 0.02, "trendPrice": 0.11, "germanProLow": 0.0, "suggestedPrice": 0.0, "reverseHoloSell": 0.27, "reverseHoloLow": 0.03, "reverseHoloTrend": 0.23, "lowPriceExPlus": 0.02, "avg1": 0.03, "avg7": 0.07, "avg30": 0.1, "reverseHoloAvg1": 0.25, "reverseHoloAvg7": 0.17, 
 
 ## 4. Cambi della Banca centrale europea
 
