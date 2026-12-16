@@ -1,6 +1,6 @@
 # Resoconto verifica fonti
 
-Eseguito: 2026-12-16 01:10 UTC, avvio: schedule
+Eseguito: 2026-12-16 15:58 UTC, avvio: schedule
 
 ## 1. TCGdex (catalogo e immagini)
 
@@ -12,32 +12,32 @@ Eseguito: 2026-12-16 01:10 UTC, avvio: schedule
 
 - carta **swsh3-136** (Furret): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, hp, types, evolveFrom, description, stage, attacks, weaknesses, retreat, regulationMark, legal, updated, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-15T12:23:52.576Z", "unit": "EUR", "idProduct": 483559, "avg": 0.1, "low": 0.02, "trend": 0.1, "avg1": 0.1, "avg7": 0.1, "avg30": 0.09, "avg-holo": 0.35, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.33, "avg7-holo": 0.3, "avg30-holo": 0.28}
-  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-15T12:24:05.435Z", "normal": {"productId": 219333, "lowPrice": 0.03, "midPrice": 0.25, "highPrice": 19.56, "marketPrice": 0.24, "directLowPrice": 0.15}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 19.56, "marketPrice": 0.39, "directLowPrice": null}}
+  - `pricing.cardmarket`: {"updated": "2026-12-16T14:33:33.029Z", "unit": "EUR", "idProduct": 483559, "avg": 0.1, "low": 0.02, "trend": 0.09, "avg1": 0.07, "avg7": 0.07, "avg30": 0.09, "avg-holo": 0.35, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.33, "avg7-holo": 0.3, "avg30-holo": 0.28}
+  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-16T14:33:46.179Z", "normal": {"productId": 219333, "lowPrice": 0.03, "midPrice": 0.25, "highPrice": 19.56, "marketPrice": 0.25, "directLowPrice": 0.15}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 19.56, "marketPrice": 0.4, "directLowPrice": null}}
 - carta **g1-RC32** (Sylveon EX): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, cameoDexIds, hp, types, suffix, attacks, weaknesses, resistances, retreat, legal, updated, thirdParty, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-15T12:23:52.553Z", "unit": "EUR", "idProduct": 288530, "avg": 43.08, "low": 14.5, "trend": 43.66, "avg1": 24, "avg7": 42.55, "avg30": 44.69, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
+  - `pricing.cardmarket`: {"updated": "2026-12-16T14:33:33.020Z", "unit": "EUR", "idProduct": 288530, "avg": 45.68, "low": 15, "trend": 45.87, "avg1": 60, "avg7": 43.11, "avg30": 44.92, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
   - `pricing.tcgplayer`: null
 
 ## 2. Cardmarket (file pubblici)
 
 - **prezzi**: scaricato, 16.1 MB
   - campi principali: version, createdAt, priceGuides
-  - createdAt: 2026-12-15T02:42:20+0100
+  - createdAt: 2026-12-16T02:43:07+0100
   - version: 1
-  - `priceGuides`: 81800 elementi
+  - `priceGuides`: 81805 elementi
   - esempio di elemento: `{"idProduct": 271439, "idCategory": 52, "avg": 171.75, "low": 109.99, "trend": 186.13, "avg1": null, "avg7": null, "avg30": null, "avg-holo": null, "low-holo": null, "trend-holo": 3.93, "avg1-holo": null, "avg7-holo": null, "avg30-holo": null}`
 - **prodotti singole**: scaricato, 14.0 MB
   - campi principali: version, createdAt, products
-  - createdAt: 2026-12-15T09:50:47+0100
+  - createdAt: 2026-12-16T12:26:22+0100
   - version: 1
-  - `products`: 76513 elementi
+  - `products`: 76517 elementi
   - esempio di elemento: `{"idProduct": 273532, "name": "Weedle [Multiply]", "idCategory": 51, "categoryName": "Pokémon Single", "idExpansion": 1585, "idMetacard": 340471, "dateAdded": "0000-00-00 00:00:00"}`
 - **prodotti sigillati**: scaricato, 990 KB
   - campi principali: version, createdAt, products
-  - createdAt: 2026-12-15T09:50:48+0100
+  - createdAt: 2026-12-16T12:26:23+0100
   - version: 1
-  - `products`: 5289 elementi
+  - `products`: 5290 elementi
   - esempio di elemento: `{"idProduct": 271439, "name": "Phantom Forces Booster", "idCategory": 52, "categoryName": "Pokémon Booster", "idExpansion": 1521, "idMetacard": 0, "dateAdded": "2007-01-01 00:00:00"}`
 
 ## 3. pokemontcg.io (prezzi TCGplayer e Cardmarket)
@@ -46,9 +46,9 @@ Eseguito: 2026-12-16 01:10 UTC, avvio: schedule
 
 ## 4. Cambi della Banca centrale europea
 
-- JPY: currency='JPY' rate='173.92'/>
+- JPY: currency='JPY' rate='173.42'/>
 			<Cube 
-- USD: currency='USD' rate='1.0733'/>
+- USD: currency='USD' rate='1.0704'/>
 			<Cube 
 
 ## 5. Carte giapponesi: immagini e prodotti Cardmarket
@@ -59,8 +59,8 @@ Eseguito: 2026-12-16 01:10 UTC, avvio: schedule
   - parziali: S12a (254/258), SV10 (98/132), SV8 (106/138)
 - carta giapponese **SV2a-210** (基本超エネルギー): immagine si, prodotto Cardmarket 719663, tendenza 10.44
 - carta giapponese **SV4a-360** (コライドンex): immagine si, prodotto Cardmarket 747714, tendenza 4.78
-- carta giapponese **M2a-250** (メガカイリューex): immagine no, prodotto Cardmarket 861493, tendenza 138.45
-- carta giapponese **S12a-262** (アルセウスVSTAR): immagine si, prodotto Cardmarket 687824, tendenza 107.19
+- carta giapponese **M2a-250** (メガカイリューex): immagine no, prodotto Cardmarket 861493, tendenza 137.93
+- carta giapponese **S12a-262** (アルセウスVSTAR): immagine si, prodotto Cardmarket 687824, tendenza 103.76
 - carta giapponese **SM12a-226** (ファイヤー&サンダー&フリーザーGX): immagine no, prodotto Cardmarket 547221, tendenza 304.65
 
 ### Prodotti Cardmarket delle carte giapponesi
