@@ -1,6 +1,6 @@
 # Resoconto verifica fonti
 
-Eseguito: 2026-12-16 15:58 UTC, avvio: schedule
+Eseguito: 2026-12-17 11:40 UTC, avvio: schedule
 
 ## 1. TCGdex (catalogo e immagini)
 
@@ -12,20 +12,20 @@ Eseguito: 2026-12-16 15:58 UTC, avvio: schedule
 
 - carta **swsh3-136** (Furret): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, hp, types, evolveFrom, description, stage, attacks, weaknesses, retreat, regulationMark, legal, updated, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-16T14:33:33.029Z", "unit": "EUR", "idProduct": 483559, "avg": 0.1, "low": 0.02, "trend": 0.09, "avg1": 0.07, "avg7": 0.07, "avg30": 0.09, "avg-holo": 0.35, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.33, "avg7-holo": 0.3, "avg30-holo": 0.28}
+  - `pricing.cardmarket`: {"updated": "2026-12-16T14:33:33.017Z", "unit": "EUR", "idProduct": 483559, "avg": 0.1, "low": 0.02, "trend": 0.09, "avg1": 0.07, "avg7": 0.07, "avg30": 0.09, "avg-holo": 0.35, "low-holo": 0.08, "trend-holo": 0.34, "avg1-holo": 0.33, "avg7-holo": 0.3, "avg30-holo": 0.28}
   - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-16T14:33:46.179Z", "normal": {"productId": 219333, "lowPrice": 0.03, "midPrice": 0.25, "highPrice": 19.56, "marketPrice": 0.25, "directLowPrice": 0.15}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.4, "highPrice": 19.56, "marketPrice": 0.4, "directLowPrice": null}}
 - carta **g1-RC32** (Sylveon EX): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, cameoDexIds, hp, types, suffix, attacks, weaknesses, resistances, retreat, legal, updated, thirdParty, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-16T14:33:33.020Z", "unit": "EUR", "idProduct": 288530, "avg": 45.68, "low": 15, "trend": 45.87, "avg1": 60, "avg7": 43.11, "avg30": 44.92, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
+  - `pricing.cardmarket`: {"updated": "2026-12-16T14:33:33.013Z", "unit": "EUR", "idProduct": 288530, "avg": 45.68, "low": 15, "trend": 45.87, "avg1": 60, "avg7": 43.11, "avg30": 44.92, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
   - `pricing.tcgplayer`: null
 
 ## 2. Cardmarket (file pubblici)
 
 - **prezzi**: scaricato, 16.1 MB
   - campi principali: version, createdAt, priceGuides
-  - createdAt: 2026-12-16T02:43:07+0100
+  - createdAt: 2026-12-17T02:44:50+0100
   - version: 1
-  - `priceGuides`: 81805 elementi
+  - `priceGuides`: 81807 elementi
   - esempio di elemento: `{"idProduct": 271439, "idCategory": 52, "avg": 171.75, "low": 109.99, "trend": 186.13, "avg1": null, "avg7": null, "avg30": null, "avg-holo": null, "low-holo": null, "trend-holo": 3.93, "avg1-holo": null, "avg7-holo": null, "avg30-holo": null}`
 - **prodotti singole**: scaricato, 14.0 MB
   - campi principali: version, createdAt, products
@@ -42,7 +42,7 @@ Eseguito: 2026-12-16 15:58 UTC, avvio: schedule
 
 ## 3. pokemontcg.io (prezzi TCGplayer e Cardmarket)
 
-- non raggiungibile (stato 500, HTTP Error 500: Internal Server Error)
+- non raggiungibile (stato 502, HTTP Error 502: Bad Gateway)
 
 ## 4. Cambi della Banca centrale europea
 
@@ -74,7 +74,7 @@ Eseguito: 2026-12-16 15:58 UTC, avvio: schedule
 
 ## 6. TCGCSV (dati TCGplayer scaricabili)
 
-- ultimo aggiornamento: 2026-12-15T20:10:36+0000
+- ultimo aggiornamento: 2026-12-16T20:06:25+0000
 - categoria 3: Pokemon
 - categoria 85: Pokemon Japan
   - set giapponesi su TCGplayer: 464, ultimi: Pokemon Card Fan Club; Pokemon Card Information Promotional cards; Unnumbered Promotional cards; Unnumbered World Championships; Vending Machine cards Series 1 (Blue); Vending Machine cards Series 2 (Red); Vending Machine cards Series 3 (Green); World Hobby Fair
