@@ -1,6 +1,6 @@
 # Catalogo
 
-Generato: 2026-12-14 21:16 UTC
+Generato: 2026-12-21 12:03 UTC
 
 - nomi delle specie da PokeAPI: 1025 nomi giapponesi
 - nomi inglesi dei set giapponesi da TCGplayer: 285
