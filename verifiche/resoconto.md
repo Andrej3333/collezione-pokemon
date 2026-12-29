@@ -1,6 +1,6 @@
 # Resoconto verifica fonti
 
-Eseguito: 2026-12-28 14:16 UTC, avvio: schedule
+Eseguito: 2026-12-29 13:31 UTC, avvio: schedule
 
 ## 1. TCGdex (catalogo e immagini)
 
@@ -12,30 +12,30 @@ Eseguito: 2026-12-28 14:16 UTC, avvio: schedule
 
 - carta **swsh3-136** (Furret): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, hp, types, evolveFrom, description, stage, attacks, weaknesses, retreat, regulationMark, legal, updated, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-28T12:25:04.912Z", "unit": "EUR", "idProduct": 483559, "avg": 0.08, "low": 0.02, "trend": 0.16, "avg1": 0.2, "avg7": 0.2, "avg30": 0.1, "avg-holo": 0.3, "low-holo": 0.08, "trend-holo": 0.39, "avg1-holo": 0.24, "avg7-holo": 0.33, "avg30-holo": 0.31}
-  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-28T12:25:20.199Z", "normal": {"productId": 219333, "lowPrice": 0.03, "midPrice": 0.25, "highPrice": 19.56, "marketPrice": 0.24, "directLowPrice": null}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.41, "highPrice": 19.56, "marketPrice": 0.41, "directLowPrice": 0.4}}
+  - `pricing.cardmarket`: {"updated": "2026-12-28T14:33:53.734Z", "unit": "EUR", "idProduct": 483559, "avg": 0.08, "low": 0.02, "trend": 0.16, "avg1": 0.2, "avg7": 0.2, "avg30": 0.1, "avg-holo": 0.3, "low-holo": 0.08, "trend-holo": 0.39, "avg1-holo": 0.24, "avg7-holo": 0.33, "avg30-holo": 0.31}
+  - `pricing.tcgplayer`: {"unit": "USD", "updated": "2026-12-28T14:34:05.721Z", "normal": {"productId": 219333, "lowPrice": 0.03, "midPrice": 0.25, "highPrice": 19.56, "marketPrice": 0.24, "directLowPrice": null}, "reverse-holofoil": {"productId": 219333, "lowPrice": 0.17, "midPrice": 0.41, "highPrice": 19.56, "marketPrice": 0.41, "directLowPrice": 0.4}}
 - carta **g1-RC32** (Sylveon EX): campi = category, id, illustrator, image, localId, name, rarity, set, variants, variants_detailed, dexId, cameoDexIds, hp, types, suffix, attacks, weaknesses, resistances, retreat, legal, updated, thirdParty, pricing
   - `pricing` presente, sotto-campi: cardmarket, tcgplayer
-  - `pricing.cardmarket`: {"updated": "2026-12-28T12:25:04.930Z", "unit": "EUR", "idProduct": 288530, "avg": 43.56, "low": 15, "trend": 42.55, "avg1": 70, "avg7": 39.5, "avg30": 42.82, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
+  - `pricing.cardmarket`: {"updated": "2026-12-28T14:33:53.736Z", "unit": "EUR", "idProduct": 288530, "avg": 43.56, "low": 15, "trend": 42.55, "avg1": 70, "avg7": 39.5, "avg30": 42.82, "avg-holo": null, "low-holo": null, "trend-holo": 7.07, "avg1-holo": 3.99, "avg7-holo": 7.23, "avg30-holo": 7.12}
   - `pricing.tcgplayer`: null
 
 ## 2. Cardmarket (file pubblici)
 
 - **prezzi**: scaricato, 16.1 MB
   - campi principali: version, createdAt, priceGuides
-  - createdAt: 2026-12-28T02:41:38+0100
+  - createdAt: 2026-12-29T02:44:54+0100
   - version: 1
-  - `priceGuides`: 81950 elementi
+  - `priceGuides`: 81951 elementi
   - esempio di elemento: `{"idProduct": 271439, "idCategory": 52, "avg": 137.45, "low": 109.99, "trend": 186.13, "avg1": null, "avg7": null, "avg30": null, "avg-holo": null, "low-holo": null, "trend-holo": 3.93, "avg1-holo": null, "avg7-holo": null, "avg30-holo": null}`
-- **prodotti singole**: scaricato, 14.0 MB
+- **prodotti singole**: scaricato, 14.1 MB
   - campi principali: version, createdAt, products
-  - createdAt: 2026-12-28T10:34:42+0100
+  - createdAt: 2026-12-29T10:57:29+0100
   - version: 1
-  - `products`: 76636 elementi
+  - `products`: 76637 elementi
   - esempio di elemento: `{"idProduct": 273532, "name": "Weedle [Multiply]", "idCategory": 51, "categoryName": "Pokémon Single", "idExpansion": 1585, "idMetacard": 340471, "dateAdded": "0000-00-00 00:00:00"}`
 - **prodotti sigillati**: scaricato, 995 KB
   - campi principali: version, createdAt, products
-  - createdAt: 2026-12-28T10:34:43+0100
+  - createdAt: 2026-12-29T10:57:30+0100
   - version: 1
   - `products`: 5316 elementi
   - esempio di elemento: `{"idProduct": 271439, "name": "Phantom Forces Booster", "idCategory": 52, "categoryName": "Pokémon Booster", "idExpansion": 1521, "idMetacard": 0, "dateAdded": "2007-01-01 00:00:00"}`
@@ -46,9 +46,9 @@ Eseguito: 2026-12-28 14:16 UTC, avvio: schedule
 
 ## 4. Cambi della Banca centrale europea
 
-- JPY: currency='JPY' rate='173.21'/>
+- JPY: currency='JPY' rate='173.58'/>
 			<Cube 
-- USD: currency='USD' rate='1.0695'/>
+- USD: currency='USD' rate='1.0677'/>
 			<Cube 
 
 ## 5. Carte giapponesi: immagini e prodotti Cardmarket
@@ -74,7 +74,7 @@ Eseguito: 2026-12-28 14:16 UTC, avvio: schedule
 
 ## 6. TCGCSV (dati TCGplayer scaricabili)
 
-- ultimo aggiornamento: 2026-12-27T20:05:31+0000
+- ultimo aggiornamento: 2026-12-28T20:05:28+0000
 - categoria 3: Pokemon
 - categoria 85: Pokemon Japan
   - set giapponesi su TCGplayer: 464, ultimi: Pokemon Card Fan Club; Pokemon Card Information Promotional cards; Unnumbered Promotional cards; Unnumbered World Championships; Vending Machine cards Series 1 (Blue); Vending Machine cards Series 2 (Red); Vending Machine cards Series 3 (Green); World Hobby Fair
@@ -82,10 +82,10 @@ Eseguito: 2026-12-28 14:16 UTC, avvio: schedule
 
 ## 7. Fonti di immagini per le carte giapponesi
 
-- Bulbagarden Archives, ricerca "Vending": 212 risultati, es. File:Vending machine SV.png; File:Vending Machine Adventures.png; File:Vending Machine VI.png; File:DPPtHGSS Vending Machine.png; File:RB Vending Machine.png
-- Bulbagarden Archives, ricerca "Expansion Sheet": 127 risultati, es. File:SetSymbolVending.png; File:4PrizeBattleVendingS3.jpg; File:PokémonMachineVendingS3.jpg; File:20DamagefromConfusionVendingS3.jpg; File:3DeckBattleVendingS3.jpg
-- Bulbagarden Archives, ricerca "Mew ex 151": 7 risultati, es. File:Mewex205PokémonCard151.jpg; File:Mewex193PokémonCard151.jpg; File:TCG Uniqlo Mew Kids.jpg; File:Mewex151PokémonCard151.jpg; File:MewexPaldeanFates216.jpg
-- Bulbapedia, ricerca "Vending series": Vending Machine cards (TCG); Master Ball (Gym Challenge 116); Max Revive (Gym Challenge 117); Moon Stone (Vending S1); Nidorina (Vending S3); Pokémon Trading Card Game
+- Bulbagarden Archives, ricerca "Vending": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
+- Bulbagarden Archives, ricerca "Expansion Sheet": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
+- Bulbagarden Archives, ricerca "Mew ex 151": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
+- Bulbapedia, ricerca "Vending series": non raggiungibile (stato 403, HTTP Error 403: Forbidden)
 - database ufficiale giapponese: risposta 200, 10 KB; inizio: `{
     "result": 1,
     "errMsg": "",
