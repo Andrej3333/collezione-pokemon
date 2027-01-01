@@ -66,3 +66,4 @@ Una riga per ogni volta che la verifica gira.
 - 2026-12-29 13:31 UTC, avvio: schedule
 - 2026-12-30 12:50 UTC, avvio: schedule
 - 2026-12-31 13:05 UTC, avvio: schedule
+- 2027-01-01 13:39 UTC, avvio: schedule
